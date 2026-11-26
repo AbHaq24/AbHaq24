@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280" role="img" aria-label="Abdul Haq - Data Analytics, Data Science, AI & ML, and RAG">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101827" />
+      <stop offset="60%" stop-color="#1C2A3C" />
+      <stop offset="100%" stop-color="#101827" />
+    </linearGradient>
+    <linearGradient id="teal-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#60C5DD" />
+    </linearGradient>
+    <pattern id="subtle-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#60C5DD" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" rx="12" fill="url(#bg-grad)" />
+  <rect width="1200" height="280" rx="12" fill="url(#subtle-grid)" />
+
+  <!-- Decorative geometric accents (right side) -->
+  <circle cx="1060" cy="140" r="110" fill="#0F766E" fill-opacity="0.10" />
+  <circle cx="1060" cy="140" r="72" fill="none" stroke="#60C5DD" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="1060" cy="140" r="36" fill="#60C5DD" fill-opacity="0.12" />
+  <path d="M980 185 L1030 148 L1068 164 L1125 102" fill="none" stroke="#60C5DD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85" />
+  <circle cx="980" cy="185" r="4.5" fill="#F8FAFC" />
+  <circle cx="1030" cy="148" r="4.5" fill="#F8FAFC" />
+  <circle cx="1068" cy="164" r="4.5" fill="#F8FAFC" />
+  <circle cx="1125" cy="102" r="5" fill="#60C5DD" />
+
+  <!-- Left vertical teal accent bar -->
+  <rect x="64" y="62" width="6" height="156" rx="3" fill="url(#teal-accent)" />
+
+  <!-- Typography -->
+  <text x="92" y="114" fill="#60C5DD" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">
+    PORTFOLIO &amp; ENGINEERING
+  </text>
+
+  <text x="90" y="164" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">
+    Abdul Haq
+  </text>
+
+  <text x="92" y="206" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">
+    Data Analytics  &#xB7;  Data Science  &#xB7;  AI &amp; ML  &#xB7;  RAG
+  </text>
+
+  <!-- Bottom subtle accent rule -->
+  <rect x="0" y="274" width="1200" height="6" rx="3" fill="url(#teal-accent)" fill-opacity="0.85" />
+</svg>
