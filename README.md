@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Abdul Haq — Data Analytics, Data Science, AI & ML, RAG" width="100%" />
+  <img src="./assets/banner.png" alt="Abdul Haq — Data Analytics, Data Science, AI & ML, RAG" width="100%" />
 </div>
 
 <br />
